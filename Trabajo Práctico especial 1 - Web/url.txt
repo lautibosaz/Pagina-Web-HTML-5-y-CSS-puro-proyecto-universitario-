@@ -1,0 +1,7 @@
+URL del sitio
+
+https://wineyfriends.000webhostapp.com
+
+URL de la api
+
+https://6675c61da8d2b4d072f1699c.mockapi.io/api/vinos

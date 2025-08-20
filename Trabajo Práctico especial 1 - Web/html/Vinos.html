@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine&Friends / Vinos</title>
+    <link rel="icon" href="../images/icon.png">
+    <link rel="stylesheet" href="../stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Wine & Friends</h1>
+        <label for="claro-oscuro" class="cambio-color" id="label-cambio"><i class="fas fa-sun icon"></i></label>
+        <input type="checkbox" id="claro-oscuro">
+        <button class="boton-menu">MENÚ</button>
+    </header>
+
+    <div class="menu">
+        <ul class="navegador">
+            <a href="../index.html">
+                <li>Inicio</li>
+            </a>
+            <a href="Bodegas.html">
+                <li>Bodegas</li>
+            </a>
+            <a href="Vinos.html">
+                <li>Vinos</li>
+            </a>
+            <a href="Contacto.html">
+                <li>Contacto</li>
+            </a>
+        </ul>
+    </div>
+
+    <div class="container-vinos">
+        <section id="section1">
+            <h1>Seleccion de los mejores vinos argentinos</h1>
+            <table>
+
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Vino</th>
+                        <th>Historia</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+
+                <tr>
+                    <td><img src="../images/rucamalen.jpg" alt=""></td>
+                    <td>Ruca Malen Capítulo 2 Malbec Orgánico 2021</td>
+                    <td>Con un profundo color violáceo, este malbec nos deleita con aromas a ciruelas y frutos negros
+                        que se complementan con hierbas y flores de campo. Al paladar es amplio, equilibrado y de buena
+                        potencia, sus taninos son elegantes, aportando una suave textura y un final largo y fresco.</td>
+                    <td>$65.000 - $80.000</td>
+                </tr>
+
+                <tr>
+                    <td><img src="../images/lacelia.png" alt=""></td>
+                    <td>La Celia Heritage Single Vineyard Malbec 2018</td>
+                    <td>De color rojo-púrpura y aromas que expresan elegancia, frutas maduras, notas balsámicas, sutil
+                        presencia floral y la crianza en roble muy clásica. En boca el vino tiene entrada elegante, con
+                        excelente estructura tánica, siendo el final persistente y frutoso.</td>
+                    <td>$26.000 - $30.000</td>
+                </tr>
+
+                <tr>
+                    <td><img src="../images/petrini.webp" alt=""></td>
+                    <td>Casa Petrini Imán 2018</td>
+                    <td>De color rojo violáceo. En nariz presenta aromas a flores violetas, hierbas silvestres, cerezas
+                        y grafito. En boca es fresco, franco, mineral, con finos taninos que se integran con la
+                        presencia de roble.</td>
+                    <td>$10.000 - $20.000</td>
+                </tr>
+
+                <tr>
+                    <td><img src="../images/catenamalbec.jpg" alt=""></td>
+                    <td>Catena Zapata Malbec Argentino 2019</td>
+                    <td>Presenta un profundo e intenso color violeta. Su aroma remite a cassis, moca, clavo de olor y
+                        marcadas notas terrosas. En boca combina densidad y dulzor con atractivos dejos minerales,
+                        suaves notas de tabaco, frutos negros y especias.</td>
+                    <td>$50.000 - $60.000</td>
+                </tr>
+
+                <tr>
+                    <td><img src="../images/trapichegranmedalla.webp" alt=""></td>
+                    <td>Trapiche Gran Medalla Malbec 2017</td>
+                    <td>De color rojo púrpura, este vino presenta un fino bouquet con aromas de cerezas negras,
+                        ciruelas, notas de lavanda, especias y minerales. En boca es volumioso, exhibiendo una elegante
+                        personalidad.. Tipo: Tinto.</td>
+                    <td>$18.000 - $30.000</td>
+                </tr>
+            </table>
+
+            <h1>Creá tu propia selección de vinos</h1>
+            <p>Acá vas a poder crear tu propia tabla de vinos favoritos!</p>
+
+            <form class="form-tabla">
+                <div>
+                    <h1>Nombre del vino:</h1>
+                    <input type="text" id="nombre-vino" required placeholder="Escriba el nombre del vino aquí">
+                    <h1>Historia del vino:</textarea></h1>
+                    <textarea type="text" id="historia-vino" required
+                        placeholder="Escriba una breve descripción del vino aqupi..."></textarea>
+                    <h1>Precio del vino:</h1>
+                    <input type="number" id="precio-vino" required placeholder="Indique el precio del vino aquí">
+                    <p><input type="button" id="boton-listaVinos" value="Enviar Información"></p>
+                    <p>Si desea editar/eliminar un vino de la tabla indique el número de fila a continuación:</p>
+                    <input type="number" id="fila">
+                    <div>
+                        <p><input type="button" id="boton-editar" value="Editar Vino"></p>
+                        <p><input type="button" id="boton-eliminar" value="Eliminar Vino"></p>
+                    </div>
+                    <p id="msg"></p>
+                </div>
+            </form>
+
+            <table id="tabla-vinos">
+                <thead>
+                    <th>Vino</th>
+                    <th>Historia</th>
+                    <th>Precio</th>
+                </thead>
+            </table>
+
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>All Rigts Reserved®</p>
+    </footer>
+    </div>
+
+    <script src="../script/main.js"></script>
+    <script src="../script/vinos.js"></script>
+</body>
+
+</html>

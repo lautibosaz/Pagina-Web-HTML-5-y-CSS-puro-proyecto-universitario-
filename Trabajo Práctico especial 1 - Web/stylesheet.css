@@ -1,0 +1,474 @@
+
+/*--------------------------------------------------Modificadores del body--------------------------------------------------*/
+
+body {
+    margin: 0;
+    background-color: rgb(87, 33, 39);
+}
+
+.body-light{
+    background-color: rgb(229, 167, 167);
+}
+
+.body-light #link a{
+    background-color: rgb(109, 61, 68);
+}
+
+.body-light p, .body-light .container-bodegas li, .body-light .container-contacto h1, .body-light .container-contacto h2,
+.body-light .container-contacto p, .body-light .container-vinos form h1, .body-light .container-vinos th, .body-light .container-vinos td {
+    color: rgb(111, 50, 58);
+}
+
+.body-light .container-vinos form h1{
+    background-color: rgb(229, 167, 167);
+    box-shadow: none;
+}
+
+.body-light #link p{
+    color: rgb(229, 167, 167);
+}
+
+.body-light .container-bodegas li::before{
+    background-image: url(images/iconolista-cambiocolor.png);
+} 
+
+
+/*--------------------------------------------------Modificadores de texto--------------------------------------------------*/
+
+section p, .footer p, td, th {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: rgb(229, 167, 167);
+    padding: 0 3%;
+    font-size: 18px;
+    white-space: 1%;
+}
+
+.form-captcha h1, .container-bodegas h1, .container-inicio h1, .container-vinos h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 35px;
+    text-align: center;
+    color: rgb(229, 167, 167);
+}
+
+section h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: auto;
+    font-size: 30px;
+    text-align: center;
+    color: rgb(229, 167, 167);
+    background-color: rgb(78, 30, 35);
+    box-shadow: 5px 5px 7px black;
+    border-radius: 3px;
+    padding: 5px 1% 5px 1%;
+}
+
+#bold {
+    font-weight: bold;
+}
+
+
+/*----------------------------------------Modificadores del ítem de la lista----------------------------------------*/
+
+.container-bodegas li{
+    padding-left: 20px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.container-bodegas li::before{
+    content: "";
+    width: 25px;
+    height: 25px;
+    background-image: url(images/iconolista.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute; 
+    left: 0;
+    transform: translateY(-10%);
+}
+
+
+/*----------------------------------------Modificadores de links----------------------------------------*/ /*(HTML Bodegas)*/
+
+#link{
+    width: auto;
+    text-align: center;
+    padding: 10px;
+}
+
+#link a{
+    text-decoration: none;
+}
+
+#link p {
+    border-radius: 3px;
+    background-color: rgb(78, 30, 35);
+    margin: 0;
+    padding: 10px;
+}
+
+
+/*--------------------------------------------------Modificadores del formulario--------------------------------------------------*/
+
+.form-captcha, .form-tabla{
+    width: 60%;
+    border: solid 6px rgb(109, 61, 68);
+    box-shadow: 5px 5px 7px;
+    border-radius: 10px;
+    margin-bottom: 2%;
+    padding-bottom: 2%;
+}
+
+.form-captcha div, .form-tabla div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px 0px 0px 10px;
+}
+
+.form-tabla div div {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+}
+
+.form-tabla div div p {
+    width: 450px;
+}
+
+.form-captcha input, .form-captcha textarea, .form-tabla input, .form-tabla textarea {
+    font-size: 16px;
+    background-color: rgb(109, 61, 68);
+    color: rgb(229, 167, 167);
+}
+
+.form-captcha input, .form-tabla input {
+    width: 30%;
+}
+
+.form-captcha textarea, .form-tabla textarea {
+    width: 80%;
+    height: 100px;
+}
+
+.form-captcha section {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-left: 5%;
+}
+
+.form-captcha button, .form-tabla button {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: rgb(229, 167, 167);
+    padding-right: 54px;
+}
+
+.form-captcha div button, #boton-listaVinos {
+    width: auto;
+    height: 30px;
+    background-color: rgb(109, 61, 68);
+    cursor: pointer;
+    padding: 4px;
+}
+
+#botoncaptcha:hover, #boton-listaVinos:hover {
+    background-color: rgb(167, 135, 135);
+}
+
+/*----------------------------------------Modificadores de la Tabla----------------------------------------*/
+
+.container-vinos table {
+    border-collapse: collapse;
+    margin: 0 1%;
+}
+
+.container-vinos th, .container-vinos td {
+    border: 3px solid rgb(109, 61, 68);
+    padding: 0 8px;
+}
+
+.container-vinos th {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 18px;
+    white-space: 1%;
+}
+
+.container-vinos table img {
+    width: 100%;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    margin: 2% 0;
+    border: solid 3px rgb(109, 61, 68);
+}
+
+.container-vinos form h1{
+    background-color: rgb(87, 33, 39);
+    box-shadow: none;
+}
+
+/*----------------------------------------Modificadores para modo CLARO/OSCURO----------------------------------------*/
+
+#claro-oscuro {
+    display: none;
+}
+
+.cambio-color {
+    display: flex;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-right: 10px;
+    background-color: rgb(109, 61, 68);
+    color: rgb(229, 167, 167);
+    box-shadow: 5px 5px 7px black;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 40px;
+    margin-left: auto;
+}
+
+.cambio-color.oscuro {
+    background-color: rgb(229, 167, 167);
+    color: rgb(109, 61, 68);
+}
+
+#label-cambio:hover {
+    background-color: rgb(167, 135, 135);
+    border-radius: 2px;
+}
+
+
+/*--------------------Modificadores varios de los contenedores principales--------------------*/ /*(Todos los HTML)*/
+
+.container-inicio section, .container-bodegas section, .container-vinos section {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    align-items: center;
+}
+
+.container-bodegas #section1 h1, .container-inicio #section1 h1, .container-vinos h1 {
+    width: auto;
+    display: inline-block;
+    text-align: center;
+    background-color: rgb(78, 30, 35);
+    box-shadow: 5px 5px 7px black;
+    border-radius: 3px;
+    padding: 5px 1% 5px 1%;
+}
+
+.container-bodegas img, .container-inicio img {
+    width: 60%;
+    height: 50%;
+    border: solid 6px rgb(109, 61, 68);
+    box-shadow: 5px 5px 7px;
+    border-radius: 10px;
+}
+
+.container-inicio section div img, .container-bodegas section div img {
+    margin: auto;
+    display: block;
+}
+
+.container-bodegas li{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(229, 167, 167);
+    font-size: 18px;
+    list-style: none;
+    padding-right: 10px;
+}
+
+.container-bodegas span, .container-inicio span {
+    font-style: italic;
+    font-weight: bold;
+}
+
+.container-inicio, .container-bodegas, .container-vinos {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+.container-contacto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    height: 100%;
+    margin: 2% 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.container-contacto h2, .container-contacto p {
+    color: rgb(229, 167, 167);
+    font-size: 20px;
+}
+
+
+/*----------------------------------------Modificadores del encabezado----------------------------------------*/
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    background-image: url(images/fondoh1.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.header.cambio-color {
+    align-self: flex-end;
+}
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(241, 186, 103);
+    font-size: 40px;
+    margin-left: 5px;
+}
+
+
+/*------------------------------Modificadores de la barra de navegación------------------------------*/
+
+.menu {
+    width: 100%;
+    display: flex;
+    background-color: rgb(37, 28, 29);
+    position: relative;
+    border-bottom: 4px solid rgb(37, 28, 29);
+}
+
+ul.navegador {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    justify-content: space-evenly;
+}
+
+ul.navegador.mostrar {
+    display: flex;
+    position: absolute;
+    z-index: 1;
+    background-color: rgb(37, 28, 29);
+}
+
+ul.navegador li {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    list-style: none;
+    margin: 0;
+    padding: 15px 20px;
+}
+
+ul.navegador li:hover {
+    background-color: rgb(123, 119, 119);
+}
+
+ul.navegador a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.boton-menu {
+    height: 81px;
+    width: 10%;
+    background-color: rgb(37, 28, 29);
+    color: white;
+}
+
+.boton-menu:hover {
+    background-color: rgb(123, 119, 119);
+}
+
+/*----------------------------------------Modificadores del footer----------------------------------------*/
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: 5%;
+    background-color: rgb(111, 50, 58);
+    margin-top: 1%;
+}
+
+
+/*--------------------------------------------------Modo Desktop--------------------------------------------------*/
+
+@media only screen and (min-width: 1024px) {
+    
+    /*----------------------------------------Modificadores de la barra de navegación----------------------------------------*/
+    
+    .boton-menu {
+        display: none;
+    }
+
+    .menu {
+        border-bottom: 4px solid rgb(48, 45, 45);
+    }
+
+    ul.navegador {
+        display: flex;
+        flex-direction: row;
+    }
+
+
+    /*------------------------------Modificadores varios de los contenedores principales------------------------------*/
+    
+    .container-inicio, .container-bodegas {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container-inicio #section2, .container-inicio #section3, .container-inicio #section1, .container-bodegas #section2,
+    .container-bodegas #section3, .container-bodegas #section4 {
+        display: flex;
+    }
+
+    .container-inicio #section1 div, .container-inicio #section3 div, .container-bodegas #section3 div {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .container-inicio #section2 div, .container-bodegas #section2 div, .container-bodegas #section4 div {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+    }
+
+    .container-inicio #section1 div img, .container-inicio #section2 div img, .container-inicio #section3 div img, 
+    .container-bodegas #section2 div img, .container-bodegas #section3 div img, .container-bodegas #section4 div img {
+        width: 40%;
+        margin: 0 1% 0 2%;
+        align-self: center;
+    }
+
+    .container-inicio #section1 #textosection1, .container-inicio #section3 #textosection3, .container-inicio #section2 #textosection2 {
+        justify-content: center;
+        align-items: center;
+        margin: 0 2% 0 1%;
+    }
+
+
+    /*------------------------------Modificadores de los links------------------------------*/ /*(HTML Bodegas)*/
+    
+    #link a :hover {
+        transform: translateY(-5px);
+        box-shadow: 5px 5px 7px rgb(229, 167, 167);
+        border-radius: 3px;
+    }
+
+    .body-light #link a :hover {
+        box-shadow: 5px 5px 7px rgb(109, 61, 68);
+    }
+}

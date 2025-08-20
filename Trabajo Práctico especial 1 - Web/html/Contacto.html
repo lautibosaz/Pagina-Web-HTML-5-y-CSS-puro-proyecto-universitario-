@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine&Friends / Contacto</title>
+    <link rel="icon" href="../images/icon.png">
+    <link rel="stylesheet" href="../stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Wine & Friends</h1>
+        <label for="claro-oscuro" class="cambio-color" id="label-cambio"><i class="fas fa-sun icon"></i></label>
+        <input type="checkbox" id="claro-oscuro">
+        <button class="boton-menu">MENÚ</button>
+    </header>
+
+    <div class="menu">
+        <ul class="navegador">
+            <a href="../index.html">
+                <li>Inicio</li>
+            </a>
+            <a href="Bodegas.html">
+                <li>Bodegas</li>
+            </a>
+            <a href="Vinos.html">
+                <li>Vinos</li>
+            </a>
+            <a href="Contacto.html">
+                <li>Contacto</li>
+            </a>
+        </ul>
+    </div>
+
+    <div class="container-contacto">
+        <form id="form" class="form-captcha">
+            <h1>Formulario de contacto</h1>
+            <div>
+                <h2>Ingrese el motivo de contacto</h2>
+                <input type="text" class="input-form" placeholder="Motivo" required>
+
+                <h2>Exprese el motivo de contacto</h2>
+                <textarea id="textoFormulario" placeholder="Exprese el motivo aquí..." required></textarea>
+            </div>
+
+            <section>
+                <h1>Ingrese sus datos personales a continuación</h1>
+                <input type="text" class="input-form" placeholder="Nombre  y apellido" required><br>
+                <input type="tel" class="input-form" placeholder="Número de teléfono" required><br>
+                <input type="email" class="input-form" placeholder="mail@gmail" required><br>
+            </section>
+
+            <div>
+                <h2 id="captcha"></h2>
+                <input type="text" placeholder="Ingrese la suma aquí" id="sumacaptcha">
+                <h2 id="verificado"></h2>
+                <button id="botoncaptcha">Enviar</button>
+            </div>
+
+        </form>
+    </div>
+
+    <footer class="footer">
+        <p>All Rigts Reserved®</p>
+    </footer>
+</div>
+
+<script src="../script/main.js"></script>
+<script src="../script/contacto.js"></script>
+</body>
+</html>
